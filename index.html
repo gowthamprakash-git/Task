@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meridian — Advisory & Executive Portal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Top Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand" aria-label="Meridian Home">
+        <span class="brand-mark">M</span>
+        <span class="brand-text">
+          <span class="brand-name">Meridian</span>
+          <span class="brand-sub">Advisory Portal</span>
+        </span>
+      </a>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#reports" class="nav-link">Reports</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="btn-logout" id="logoutBtn">
+          <span>Logout</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path>
+            <polyline points="16 17 21 12 16 7"></polyline>
+            <line x1="21" y1="12" x2="9" y2="12"></line>
+          </svg>
+        </button>
+
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Home / Hero Section -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Executive Workspace · Q4 Edition</span>
+          <h1 class="hero-headline">
+            Clarity at every decision, <em>crafted</em> with precision.
+          </h1>
+          <p class="hero-lead">
+            A calm, high-contrast command surface designed for leadership teams. Review curated quarterly briefings, operational benchmarks, and private correspondence in one composed space.
+          </p>
+          <div class="hero-cta">
+            <a href="#reports" class="btn-primary">Explore Reports</a>
+            <a href="#about" class="btn-secondary">Our Philosophy</a>
+          </div>
+          <div class="hero-stats">
+            <div>
+              <div class="stat-value">98.4%</div>
+              <div class="stat-label">Portfolio Retention</div>
+            </div>
+            <div>
+              <div class="stat-value">24</div>
+              <div class="stat-label">Active Briefings</div>
+            </div>
+            <div>
+              <div class="stat-value">+18.6%</div>
+              <div class="stat-label">Annual Yield</div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Executive Snapshot">
+          <div class="hero-card-header">
+            <h2 class="hero-card-title">Morning Dispatch</h2>
+            <span class="badge-live">Updated Today</span>
+          </div>
+          <div class="brief-item">
+            <div>
+              <div class="brief-name">Global Liquidity Index</div>
+              <div class="brief-meta">Treasury Desk · Verified</div>
+            </div>
+            <div class="brief-metric">+4.2%</div>
+          </div>
+          <div class="brief-item">
+            <div>
+              <div class="brief-name">Operating Margin Target</div>
+              <div class="brief-meta">Fiscal Review · On Track</div>
+            </div>
+            <div class="brief-metric">31.8%</div>
+          </div>
+          <div class="brief-item">
+            <div>
+              <div class="brief-name">Client Satisfaction Score</div>
+              <div class="brief-meta">Private Advisory · Q4</div>
+            </div>
+            <div class="brief-metric">4.9 / 5</div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section section-subtle" id="about">
+      <div class="container about-grid">
+        <div class="about-copy">
+          <span class="eyebrow">About Meridian</span>
+          <h2 class="section-title" style="margin-top: 14px;">
+            Quiet confidence over <em>noise</em> and clutter.
+          </h2>
+          <p>
+            Founded on the principle that great interfaces disappear behind great thinking, Meridian pairs classic editorial typography with disciplined visual hierarchy. Every metric, brief, and correspondence channel is intentionally arranged so your first impression feels composed and enduring.
+          </p>
+          <p>
+            Our advisory studio partners with founders, directors, and institutional stewards to distill complex operational narratives into clear, actionable documents.
+          </p>
+          <div class="signature">
+            <div>
+              <div class="signature-name">Eleanor Vance</div>
+              <div class="signature-role">Managing Partner</div>
+            </div>
+            <span class="eyebrow">Est. 2019</span>
+          </div>
+        </div>
+
+        <div class="pillars">
+          <article class="pillar-card">
+            <div class="pillar-num">01</div>
+            <div>
+              <h3 class="pillar-title">Measured Precision</h3>
+              <p class="pillar-desc">Every figure is audited against primary ledgers and presented without visual distraction.</p>
+            </div>
+          </article>
+          <article class="pillar-card">
+            <div class="pillar-num">02</div>
+            <div>
+              <h3 class="pillar-title">Private Discretion</h3>
+              <p class="pillar-desc">Session-aware access controls and concise audit trails keep sensitive briefings protected.</p>
+            </div>
+          </article>
+          <article class="pillar-card">
+            <div class="pillar-num">03</div>
+            <div>
+              <h3 class="pillar-title">Timeless Form</h3>
+              <p class="pillar-desc">Balanced serif headlines and warm paper tones ensure effortless reading across every device.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reports Section -->
+    <section class="section" id="reports">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Intelligence Archive</span>
+            <h2 class="section-title" style="margin-top: 14px;">
+              Quarterly <em>Reports</em>
+            </h2>
+            <p>Select a category to filter published executive memoranda and operational reviews.</p>
+          </div>
+          <div class="filter-group" role="tablist" aria-label="Filter reports by category">
+            <button class="filter-btn active" data-filter="all" type="button">All</button>
+            <button class="filter-btn" data-filter="financial" type="button">Financial</button>
+            <button class="filter-btn" data-filter="strategy" type="button">Strategy</button>
+            <button class="filter-btn" data-filter="operations" type="button">Operations</button>
+          </div>
+        </div>
+
+        <div class="reports-table-wrap">
+          <table class="reports-table">
+            <thead>
+              <tr>
+                <th>Document</th>
+                <th>Category</th>
+                <th>Published</th>
+                <th>Status</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody id="reportsBody">
+              <tr data-category="financial">
+                <td>
+                  <div class="report-title">Q4 Capital Allocation &amp; Yield Review</div>
+                  <div class="report-subtitle">Ref. MR-2026-401 · 28 pages</div>
+                </td>
+                <td>Financial</td>
+                <td>Dec 12, 2026</td>
+                <td><span class="status-pill status-published">Published</span></td>
+                <td><button type="button" class="btn-table-action" data-report="Q4 Capital Allocation &amp; Yield Review">Open Brief</button></td>
+              </tr>
+              <tr data-category="strategy">
+                <td>
+                  <div class="report-title">European Market Expansion Outlook</div>
+                  <div class="report-subtitle">Ref. MR-2026-389 · 19 pages</div>
+                </td>
+                <td>Strategy</td>
+                <td>Dec 04, 2026</td>
+                <td><span class="status-pill status-reviewed">Reviewed</span></td>
+                <td><button type="button" class="btn-table-action" data-report="European Market Expansion Outlook">Open Brief</button></td>
+              </tr>
+              <tr data-category="operations">
+                <td>
+                  <div class="report-title">Infrastructure Resilience &amp; SLA Audit</div>
+                  <div class="report-subtitle">Ref. MR-2026-374 · 14 pages</div>
+                </td>
+                <td>Operations</td>
+                <td>Nov 21, 2026</td>
+                <td><span class="status-pill status-published">Published</span></td>
+                <td><button type="button" class="btn-table-action" data-report="Infrastructure Resilience &amp; SLA Audit">Open Brief</button></td>
+              </tr>
+              <tr data-category="financial">
+                <td>
+                  <div class="report-title">Annual Treasury &amp; Hedging Summary</div>
+                  <div class="report-subtitle">Ref. MR-2026-352 · 34 pages</div>
+                </td>
+                <td>Financial</td>
+                <td>Nov 08, 2026</td>
+                <td><span class="status-pill status-archived">Archived</span></td>
+                <td><button type="button" class="btn-table-action" data-report="Annual Treasury &amp; Hedging Summary">Open Brief</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-subtle" id="contact">
+      <div class="container contact-grid">
+        <div>
+          <span class="eyebrow">Private Desk</span>
+          <h2 class="section-title" style="margin-top: 14px;">
+            Start a <em>conversation</em> with our team.
+          </h2>
+          <p style="color: var(--ink-muted); margin-top: 16px;">
+            Whether requesting a custom briefing or scheduling an executive consultation, our concierge responds within one business day.
+          </p>
+
+          <div class="contact-details">
+            <div class="contact-item">
+              <div class="contact-label">Direct Line</div>
+              <div class="contact-value">+1 (212) 555-0194</div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-label">Correspondence</div>
+              <div class="contact-value">desk@meridianadvisory.example</div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-label">Headquarters</div>
+              <div class="contact-value">420 Madison Avenue, Suite 1800</div>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form-card" id="contactForm">
+          <div class="form-grid">
+            <div class="form-field">
+              <label for="contactName">Full Name</label>
+              <input id="contactName" type="text" placeholder="Clara Sterling" required>
+            </div>
+            <div class="form-field">
+              <label for="contactEmail">Email Address</label>
+              <input id="contactEmail" type="email" placeholder="clara@company.com" required>
+            </div>
+          </div>
+          <div class="form-field">
+            <label for="contactSubject">Subject</label>
+            <input id="contactSubject" type="text" placeholder="Inquiry regarding Q4 briefing" required>
+          </div>
+          <div class="form-field">
+            <label for="contactMessage">Message</label>
+            <textarea id="contactMessage" placeholder="Share a brief note on how we can assist..." required></textarea>
+          </div>
+          <button type="submit" class="btn-primary">Send Correspondence</button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Meridian Advisory. All rights reserved.</span>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#reports">Reports</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Logout Confirmation Modal -->
+  <div class="modal-backdrop" id="logoutModal" role="dialog" aria-modal="true" aria-labelledby="logoutTitle">
+    <div class="modal-card">
+      <h3 class="modal-title" id="logoutTitle">End current session?</h3>
+      <p class="modal-desc">
+        You are about to sign out of the Meridian Advisory Portal. Any unsaved draft correspondence will be cleared.
+      </p>
+      <div class="modal-actions">
+        <button type="button" class="btn-secondary" id="cancelLogout">Stay Signed In</button>
+        <button type="button" class="btn-primary" id="confirmLogout">Confirm Logout</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      const navbar = document.getElementById("navbar");
+      const navToggle = document.getElementById("navToggle");
+      const navMenu = document.getElementById("navMenu");
+      const navLinks = document.querySelectorAll(".nav-link");
+      const sections = document.querySelectorAll("main section[id]");
+      const filterBtns = document.querySelectorAll(".filter-btn");
+      const reportRows = document.querySelectorAll("#reportsBody tr");
+      const reportButtons = document.querySelectorAll(".btn-table-action");
+      const contactForm = document.getElementById("contactForm");
+      const formStatus = document.getElementById("formStatus");
+      const logoutBtn = document.getElementById("logoutBtn");
+      const logoutModal = document.getElementById("logoutModal");
+      const cancelLogout = document.getElementById("cancelLogout");
+      const confirmLogout = document.getElementById("confirmLogout");
+      const toast = document.getElementById("toast");
+
+      let toastTimer;
+      function showToast(message) {
+        toast.textContent = message;
+        toast.classList.add("show");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toast.classList.remove("show"), 3200);
+      }
+
+      // Scroll elevation & active nav highlight
+      window.addEventListener("scroll", () => {
+        navbar.classList.toggle("scrolled", window.scrollY > 12);
+        let current = "home";
+        sections.forEach((sec) => {
+          if (window.scrollY >= sec.offsetTop - 130) {
+            current = sec.id;
+          }
+        });
+        navLinks.forEach((link) => {
+          link.classList.toggle("active", link.getAttribute("href") === "#" + current);
+        });
+      });
+
+      // Mobile menu toggle
+      navToggle.addEventListener("click", () => {
+        const isOpen = navMenu.classList.toggle("open");
+        navToggle.setAttribute("aria-expanded", String(isOpen));
+      });
+
+      navLinks.forEach((link) => {
+        link.addEventListener("click", () => {
+          navMenu.classList.remove("open");
+          navToggle.setAttribute("aria-expanded", "false");
+        });
+      });
+
+      // Report category filters
+      filterBtns.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          filterBtns.forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+          const filter = btn.dataset.filter;
+          reportRows.forEach((row) => {
+            row.style.display = filter === "all" || row.dataset.category === filter ? "" : "none";
+          });
+        });
+      });
+
+      // Report action preview toast
+      reportButtons.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          showToast("Opening brief: " + btn.dataset.report);
+        });
+      });
+
+      // Contact form handler
+      contactForm.addEventListener("submit", (e) => {
+        e.preventDefault();
+        const name = document.getElementById("contactName").value.trim();
+        formStatus.textContent = "Thank you, " + name + ". Your correspondence has been logged.";
+        contactForm.reset();
+        showToast("Correspondence sent.");
+      });
+
+      // Logout modal flow
+      logoutBtn.addEventListener("click", () => {
+        logoutModal.classList.add("open");
+      });
+
+      cancelLogout.addEventListener("click", () => {
+        logoutModal.classList.remove("open");
+      });
+
+      logoutModal.addEventListener("click", (e) => {
+        if (e.target === logoutModal) {
+          logoutModal.classList.remove("open");
+        }
+      });
+
+      confirmLogout.addEventListener("click", () => {
+        logoutModal.classList.remove("open");
+        showToast("You have been signed out safely.");
+      });
+    })();
+  </script>
+</body>
+</html>
